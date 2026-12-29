@@ -1,0 +1,21 @@
+# One [[site]] block per venue. See README.md for the three types.
+
+[[site]]
+id = "brauerij"
+name = "De Brauerij"
+type = "ical"
+url = "https://debrauerij.nl/events/?ical=1"
+location = "De Brauerij, Mehrer Straße 1, 47559 Kranenburg-Niel"
+
+[[site]]
+id = "waard"
+name = "De Waard van Kekerdom"
+type = "html"
+url = "https://waardvankekerdom.nl/"
+location = "De Waard van Kekerdom, Weverstraat 94, 6579 AG Kekerdom"
+block = "div.et_pb_column"               # the box around one event
+date = "h5"                              # inside it: Dutch date and time
+title = "h2"                             # inside it: the title
+description = ".et_pb_toggle_content"    # inside it: longer text (optional)
+# Free gigs here carry a leftover link to another event's tickets, so only follow real ticket links.
+link_text = "ticket|\\bhier\\b"
