@@ -1,18 +1,6 @@
 {
- "month": "2026-12",
+ "month": "2027-01",
  "events": [
-  {
-   "id": "waard-844304cfb04ee17d",
-   "site": "waard",
-   "title": "Oud en Nieuw Dansfeest",
-   "start": "2026-12-31T21:30:00+01:00",
-   "end": "2026-12-31T23:30:00+01:00",
-   "url": "https://hipsy.nl/event/252923-oud-en-nieuw-dansfeest",
-   "description": "",
-   "location": "De Waard van Kekerdom, Weverstraat 94, 6579 AG Kekerdom",
-   "rrule": null,
-   "first_seen": "2026-12-28T17:56:47+00:00"
-  },
   {
    "id": "waard-4547c4b317c59a52",
    "site": "waard",
